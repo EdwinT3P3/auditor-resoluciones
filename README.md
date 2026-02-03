@@ -1,3 +1,20 @@
+# 🚀 Auditor Pro V2 - Sistema de Control de Resoluciones
+
+Herramienta avanzada desarrollada con **Next.js 15**, **TypeScript** y **Tailwind CSS** para la auditoría de documentos legales.
+
+## ✨ Características
+- 🔍 **Detección Inteligente:** Localiza saltos correlativos (iniciando desde 001) para asegurar la integridad de las series.
+- 📊 **Estadísticas Visuales:** Gráficos interactivos con Recharts que resaltan datos críticos de 2026.
+- 📄 **Reportes PDF:** Exportación oficial con logo institucional y tablas automatizadas.
+- 🌓 **Modo Oscuro:** Interfaz optimizada para reducir la fatiga visual.
+- 🔐 **Seguridad:** Panel protegido por login.
+
+## 🛠️ Instalación
+1. `npm install`
+2. `npm run dev`
+
+## 📝 Uso
+Importa el archivo Excel exportado de la plataforma para iniciar el escaneo automático de faltantes.
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
